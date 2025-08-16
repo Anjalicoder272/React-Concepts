@@ -1,0 +1,20 @@
+.App {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.outer {
+  background: #eee;
+  border-radius: 20px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.inner {
+  background: linear-gradient(90deg, #4cafef, #2196f3);
+  color: white;
+  justify-content: center;
+  transition: 0.5s ease-in;
+  border-radius: 20px;
+}
